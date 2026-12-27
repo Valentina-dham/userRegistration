@@ -1,0 +1,12 @@
+com\example\registration\error\ApiExceptionHandler.class
+com\example\registration\user\User.class
+com\example\registration\config\SecurityConfig.class
+com\example\registration\user\UserController.class
+com\example\registration\error\ApiError.class
+com\example\registration\user\UserService.class
+com\example\registration\config\PasswordConfig.class
+com\example\registration\user\UserRepository.class
+com\example\registration\user\UserResponse.class
+com\example\registration\RegistrationApplication.class
+com\example\registration\user\EmailAlreadyRegisteredException.class
+com\example\registration\user\RegisterRequest.class

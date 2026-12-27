@@ -1,0 +1,6 @@
+# In-memory database for trying the app without PostgreSQL. Data is lost on restart.
+spring:
+  datasource:
+    url: jdbc:h2:mem:registration;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
